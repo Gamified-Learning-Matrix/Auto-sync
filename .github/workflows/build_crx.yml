@@ -31,7 +31,7 @@ jobs:
             extensionDir: '.'
             crxFilePath: './extension.zip'
 
-      - uses: cardinalby/webext-buildtools-chrome-crx-action@v2
+      - uses: cardinalby/webext-buildtools-chrome-crx-action@2d3b64d6a82a252eac2dc82ee90760c5217024fa # v2
         with:
            zipFilePath: './extension.zip'
            crxFilePath: './extension.crx'
